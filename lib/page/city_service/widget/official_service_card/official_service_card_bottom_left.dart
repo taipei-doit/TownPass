@@ -35,7 +35,7 @@ class _Health extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
-      onTap: () async {
+      onTap: () {
         // TODO: add link
       },
       child: Padding(
@@ -79,7 +79,7 @@ class _GovernmentApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
-      onTap: () async {
+      onTap: () {
         // TODO: add link
       },
       child: Padding(
