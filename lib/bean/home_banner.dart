@@ -2,6 +2,7 @@ import 'package:json_annotation/json_annotation.dart';
 
 part 'home_banner.g.dart';
 
+/// 首頁輪播圖列表資料模型
 @JsonSerializable(explicitToJson: true)
 class HomeBannerList {
   final List<HomeBannerItem> data;
@@ -13,6 +14,7 @@ class HomeBannerList {
   Map<String, dynamic> toJson() => _$HomeBannerListToJson(this);
 }
 
+/// 首頁輪播圖單一項目資料模型
 @JsonSerializable(explicitToJson: true)
 class HomeBannerItem {
   @JsonKey(name: 'image_url')
