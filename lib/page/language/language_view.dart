@@ -25,7 +25,7 @@ class LanguageView extends GetView<LanguageViewController> {
       body: TPSettingList(
         children: [
           TPSettingListTile.selectionList(
-            onIndexChange: (index) => controller.onIndexChange(index),
+            onIndexChange: controller.onIndexChange,
             selections: _buildLanguageSelections(),
           ),
         ],
