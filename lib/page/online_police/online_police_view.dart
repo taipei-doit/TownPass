@@ -23,7 +23,7 @@ class OnlinePoliceView extends StatelessWidget {
             const SizedBox(height: 4),
             _Card(
                 icon: Assets.svg.iconOnlineReporting.svg(),
-                onTap: () async => await TPRoute.openUri(
+                onTap: () => TPRoute.openUri(
                       uri: 'https://taipei-pass-service.vercel.app/police-report',
                     ),
                 child: Row(
@@ -44,7 +44,7 @@ class OnlinePoliceView extends StatelessWidget {
             const SizedBox(height: 8),
             _Card(
               icon: Assets.svg.iconCaseSearch.svg(),
-              onTap: () async => await TPRoute.openUri(
+              onTap: () => TPRoute.openUri(
                 uri: 'https://taipei-pass-service.vercel.app/police-report/record',
               ),
               child: Row(
@@ -73,7 +73,7 @@ class OnlinePoliceView extends StatelessWidget {
                       Expanded(
                         child: _Card(
                           icon: Assets.svg.icon110.svg(),
-                          onTap: () async => await launchUrl(Uri.parse('tel://110')),
+                          onTap: () => launchUrl(Uri.parse('tel://110')),
                           child: const Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -87,7 +87,7 @@ class OnlinePoliceView extends StatelessWidget {
                       Expanded(
                         child: _Card(
                           icon: Assets.svg.icon119.svg(),
-                          onTap: () async => await launchUrl(Uri.parse('tel://119')),
+                          onTap: () => launchUrl(Uri.parse('tel://119')),
                           child: const Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -107,7 +107,7 @@ class OnlinePoliceView extends StatelessWidget {
                       Expanded(
                         child: _Card(
                           icon: Assets.svg.icon165.svg(),
-                          onTap: () async => await launchUrl(Uri.parse('tel://165')),
+                          onTap: () => launchUrl(Uri.parse('tel://165')),
                           child: const Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -121,7 +121,7 @@ class OnlinePoliceView extends StatelessWidget {
                       Expanded(
                         child: _Card(
                           icon: Assets.svg.icon113.svg(),
-                          onTap: () async => await launchUrl(Uri.parse('tel://113')),
+                          onTap: () => launchUrl(Uri.parse('tel://113')),
                           child: const Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -157,7 +157,7 @@ class _Card extends TPCard {
   Widget build(BuildContext context) {
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
-      onTap: () => onTap?.call(),
+      onTap: onTap,
       child: TPCard(
         cornerRadius: 8,
         child: Stack(
